@@ -1,0 +1,35 @@
+{
+  "titel": "Modolean",
+  "tagline": "OPEN A NEW FLAVOUR.",
+  "intro": "Tracks turned into visuals: cold, loud, colourful worlds built frame by frame on the beat.",
+  "url": "https://modolean.github.io/",
+  "links": [
+    {
+      "type": "youtube",
+      "hoofd": true,
+      "titel": "Subscribe on YouTube",
+      "sub": "Shorts + DJ sets · @modolean",
+      "href": "https://www.youtube.com/@modolean?sub_confirmation=1"
+    },
+    {
+      "type": "video",
+      "titel": "Latest Shorts",
+      "sub": "Newest flavours first",
+      "href": "https://www.youtube.com/@modolean/shorts"
+    },
+    {
+      "type": "instagram",
+      "titel": "Instagram",
+      "sub": "Reels · @modolean.fm",
+      "href": "https://www.instagram.com/modolean.fm/"
+    },
+    {
+      "type": "tiktok",
+      "titel": "TikTok",
+      "sub": "Shorts · @modolean.fm",
+      "href": "https://www.tiktok.com/@modolean.fm"
+    }
+  ],
+  "eigenaar": "modolean",
+  "repo": "modolean.github.io"
+}
