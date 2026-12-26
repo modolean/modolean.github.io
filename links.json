@@ -1,33 +1,27 @@
 {
-  "titel": "Modolean",
-  "tagline": "OPEN A NEW FLAVOUR.",
-  "intro": "Tracks turned into visuals: cold, loud, colourful worlds built frame by frame on the beat.",
+  "titel": "Lost Encyclopedia",
+  "tagline": "Lost places. Found stories.",
+  "intro": "History and geography, one entry at a time: Pompeii, Rome, Stonehenge, volcanoes and vanished worlds.",
   "url": "https://modolean.github.io/",
   "links": [
     {
       "type": "youtube",
       "hoofd": true,
       "titel": "Subscribe on YouTube",
-      "sub": "Shorts + DJ sets · @modolean",
-      "href": "https://www.youtube.com/@modolean?sub_confirmation=1"
-    },
-    {
-      "type": "video",
-      "titel": "Latest Shorts",
-      "sub": "Newest flavours first",
-      "href": "https://www.youtube.com/@modolean/shorts"
+      "sub": "History, explained · @lostencyclopedia",
+      "href": "https://www.youtube.com/@lostencyclopedia?sub_confirmation=1"
     },
     {
       "type": "instagram",
       "titel": "Instagram",
-      "sub": "Reels · @modolean.fm",
-      "href": "https://www.instagram.com/modolean.fm/"
+      "sub": "@lost.encyclopedia",
+      "href": "https://www.instagram.com/lost.encyclopedia/"
     },
     {
       "type": "tiktok",
       "titel": "TikTok",
-      "sub": "Shorts · @modolean.fm",
-      "href": "https://www.tiktok.com/@modolean.fm"
+      "sub": "@lostencyclopedia",
+      "href": "https://www.tiktok.com/@lostencyclopedia"
     }
   ],
   "eigenaar": "modolean",

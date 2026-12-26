@@ -14,7 +14,6 @@ const knoppen = c.links.filter(l => !l.uit).map(l => `  <a class="btn${l.hoofd ?
     ${ICON[l.type] || ICON.link}
     <span><b>${esc(l.titel)}</b><small>${esc(l.sub || '')}</small></span><span class="arr">→</span>
   </a>`).join('\n');
-const [w1, ...rest] = c.titel.split(' ');
 const host = c.url.replace(/^https?:\/\//, '').replace(/\/$/, '').toUpperCase();
 const html = `<!doctype html>
 <html lang="en">
@@ -27,43 +26,29 @@ const html = `<!doctype html>
 <meta property="og:description" content="${esc(c.intro)}">
 <meta property="og:image" content="${esc(c.url)}logo.png">
 <meta property="og:url" content="${esc(c.url)}">
-<meta name="theme-color" content="#0B0B0E">
+<meta name="theme-color" content="#0E2F25">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;1,800;1,900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--violet:#9B5CFF;--ink:#0B0B0E;--can:#F4F3EF;--card:#18181D;--line:#2A2A31;--mute:#9A9AA6}
-*{box-sizing:border-box}
-html,body{margin:0;overflow-x:hidden;background:var(--ink);color:var(--can);font-family:Inter,system-ui,sans-serif}
-body{min-height:100vh;display:flex;justify-content:center;padding:0 20px 40px}
-.strook{position:fixed;top:0;left:0;right:0;height:10px;background:linear-gradient(90deg,#B4FF1A,#1E3BFF,#FF9A1A,#BDEBFF,#A85CFF,#F4F3EF,#FF4A12,#FF2E93,#00F5C8,#FFE500,#D80032,#5B3BFF)}
-main{width:100%;max-width:460px;text-align:center;padding-top:58px}
-.logo{width:104px;height:104px;border-radius:50%;display:block;margin:0 auto 22px;box-shadow:6px 5px 0 var(--can)}
-h1{margin:0}
-h1 img{width:min(300px,80%);height:auto;display:block;margin:0 auto}
-.tag{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-style:italic;font-size:22px;letter-spacing:1.5px;color:var(--violet);margin:16px 0 6px}
-.sub{color:var(--mute);font-size:15px;line-height:1.5;margin:0 0 28px}
-a.btn{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 14px;padding:16px 18px;border:2px solid var(--line);border-radius:4px;background:var(--card);color:var(--can);text-decoration:none;text-align:left;transition:transform .12s,border-color .12s,box-shadow .12s;transform:skewX(-6deg)}
-a.btn>*{transform:skewX(6deg)}
-a.btn:hover,a.btn:focus-visible{border-color:var(--violet);box-shadow:5px 4px 0 var(--violet);outline:none}
-a.btn.main{background:var(--violet);color:var(--ink);border-color:var(--violet);box-shadow:5px 4px 0 var(--can)}
-a.btn.main small{color:#1d0d40}
-a.btn svg{flex:0 0 26px;width:26px;height:26px}
-a.btn b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:23px;letter-spacing:.4px;line-height:1.05;text-transform:uppercase}
-a.btn small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
-a.btn .arr{margin-left:auto;font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:20px;opacity:.8}
-footer{margin-top:30px;color:#55555f;font-size:13px;font-family:"Barlow Condensed",sans-serif;font-weight:600;letter-spacing:2.5px}
+*{box-sizing:border-box}html,body{margin:0;background:#0E2F25;color:#F1E7CB;font-family:"DM Sans",system-ui,sans-serif}
+body{min-height:100vh;display:flex;justify-content:center;padding:44px 20px 40px}main{width:100%;max-width:460px;text-align:center}
+.logo{width:120px;height:120px;border-radius:50%;display:block;margin:0 auto 22px;border:4px solid #F1E7CB}h1{margin:0}h1 img{width:min(360px,92%);height:auto}
+.tag{font-family:"DM Serif Display",serif;font-size:21px;color:#C9A24B;margin:16px 0 8px}.sub{color:#B9C4B2;font-size:16px;line-height:1.5;margin:0 0 28px}
+a.btn{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:16px 18px;border:2px solid #2B5647;border-radius:14px;background:#143D30;color:#F1E7CB;text-decoration:none;text-align:left}
+a.btn:hover,a.btn:focus-visible{border-color:#C9A24B;outline:none}a.btn.main{background:#C9A24B;border-color:#C9A24B;color:#0E2F25}a.btn.main small{color:#0E2F25}
+a.btn svg{flex:0 0 26px;width:26px;height:26px}a.btn b{display:block;font:400 19px/1.15 "DM Serif Display",serif}a.btn small{display:block;color:#B9C4B2;font-size:14px;margin-top:3px}a.btn .arr{margin-left:auto}
+footer{margin-top:26px;color:#B9C4B2;font-size:13px}
 </style>
 </head>
 <body>
-<div class="strook"></div>
 <main>
-  <img class="logo" src="logo.png" alt="${esc(c.titel)} logo" width="104" height="104">
-  <h1><img src="woordmerk.svg" alt="${esc(c.titel)}" width="300" height="47"></h1>
+  <img class="logo" src="logo.png" alt="${esc(c.titel)} logo" width="96" height="96">
+  <h1><img src="woordmerk.png" alt="${esc(c.titel)}"></h1>
   <p class="tag">${esc(c.tagline)}</p>
   <p class="sub">${esc(c.intro)}</p>
 ${knoppen}
-  <footer>${esc(host)}</footer>
+  <footer>${esc(c.titel)}</footer>
 </main>
 </body>
 </html>
